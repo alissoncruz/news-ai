@@ -1,0 +1,117 @@
+site_name: Arquitetura de sistemas de IA
+site_description: >-
+  Ebook de estudo sobre arquitetura de sistemas com modelos de linguagem.
+  Trilha para quem vem de engenharia de software e passa a desenhar sistemas de IA.
+site_author: Alisson
+site_url: https://alissoncruz.github.io/news-ai/
+repo_url: https://github.com/alissoncruz/news-ai
+repo_name: alissoncruz/news-ai
+edit_uri: edit/main/docs/
+copyright: Alisson. Estudo diário, atualizado capítulo a capítulo.
+
+docs_dir: docs
+strict: true
+
+theme:
+  name: material
+  language: pt-BR
+  font: false
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/weather-night
+        name: Modo escuro
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/weather-sunny
+        name: Modo claro
+  features:
+    - navigation.instant
+    - navigation.instant.prefetch
+    - navigation.tracking
+    - navigation.sections
+    - navigation.expand
+    - navigation.indexes
+    - navigation.path
+    - navigation.top
+    - navigation.footer
+    - toc.follow
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+    - content.action.edit
+
+plugins:
+  - search:
+      lang: pt
+  - git-revision-date-localized:
+      type: date
+      timezone: America/Sao_Paulo
+      locale: pt_BR
+      fallback_to_build_date: true
+      # Warnings do plugin (clone raso, arquivo sem histórico) não derrubam o deploy.
+      # A data continua aparecendo; com histórico git ela é a do último commit da página.
+      strict: false
+
+markdown_extensions:
+  - abbr
+  - admonition
+  - attr_list
+  - def_list
+  - footnotes
+  - md_in_html
+  - tables
+  - toc:
+      permalink: true
+  - pymdownx.details
+  - pymdownx.highlight:
+      anchor_linenums: true
+      line_spans: __span
+      pygments_lang_class: true
+  - pymdownx.inlinehilite
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+
+validation:
+  nav:
+    omitted_files: warn
+  links:
+    not_found: warn
+    absolute_links: warn
+    unrecognized_links: warn
+    anchors: warn
+
+nav:
+  - Início: index.md
+  - Arquitetura:
+      - Arquitetura de referência: arquitetura/referencia.md
+  - Estudos de caso:
+      - Loja online e entregas: estudos-de-caso/loja-entregas.md
+  - Fundamentos de LLM:
+      - fundamentos/index.md
+      - Tokens, janela de contexto e statelessness: fundamentos/tokens-janela-contexto.md
+      - Embeddings: fundamentos/embeddings.md
+      - Parâmetros de geração: fundamentos/parametros-geracao.md
+  - RAG:
+      - rag/index.md
+      - O que é RAG: rag/o-que-e-rag.md
+      - Chunking e indexação: rag/chunking-e-indexacao.md
+      - Busca e o que volta ao prompt: rag/busca-e-prompt.md
+  - Agentes e tool calling:
+      - agentes/index.md
+      - Tool calling: agentes/tool-calling.md
+      - O loop do agente: agentes/loop-do-agente.md
+  - IA em produção:
+      - producao/index.md
+      - Avaliação: producao/avaliacao.md
+      - Observabilidade: producao/observabilidade.md
+      - Custo e latência: producao/custo-e-latencia.md
