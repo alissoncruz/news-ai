@@ -12,8 +12,13 @@ copyright: Alisson. Estudo diário, atualizado capítulo a capítulo.
 docs_dir: docs
 strict: true
 
+# Página do autor fica fora do menu. O atalho é o botão EU no cabeçalho.
+not_in_nav: |
+  autor.md
+
 theme:
   name: material
+  custom_dir: overrides
   language: pt-BR
   font: false
   palette:
@@ -46,6 +51,9 @@ theme:
     - search.highlight
     - content.code.copy
     - content.action.edit
+
+extra_css:
+  - stylesheets/extra.css
 
 plugins:
   - search:

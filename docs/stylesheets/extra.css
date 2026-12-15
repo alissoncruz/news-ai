@@ -1,0 +1,23 @@
+/* Atalho EU no cabeçalho, ao lado do GitHub. O botão padrão é só ícone. */
+.md-header__button.md-header__author {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.2rem;
+  margin-inline: 0.15rem 0;
+  padding: 0.35rem 0.45rem;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  line-height: 1;
+  white-space: nowrap;
+  text-decoration: none;
+}
+
+.md-header__author-icon {
+  display: inline-flex;
+}
+
+.md-header__author-icon svg {
+  width: 1.15rem;
+  height: 1.15rem;
+}
