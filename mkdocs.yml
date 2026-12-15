@@ -96,6 +96,8 @@ nav:
       - Arquitetura de referência: arquitetura/referencia.md
   - Estudos de caso:
       - Loja online e entregas: estudos-de-caso/loja-entregas.md
+  - Certificações:
+      - Anthropic e Google: certificacoes/anthropic-e-google.md
   - Fundamentos de LLM:
       - fundamentos/index.md
       - Tokens, janela de contexto e statelessness: fundamentos/tokens-janela-contexto.md

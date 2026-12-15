@@ -14,6 +14,7 @@ Os dois capítulos do topo mostram o sistema inteiro. O resto da trilha abre cad
 2. **[Estudo de caso: entregas](estudos-de-caso/loja-entregas.md).** A mesma arquitetura numa loja online, com "cadê meu pedido?" e atraso de entrega.
 3. **[Fundamentos de LLM](fundamentos/index.md).** O mecanismo de uma chamada. O capítulo de tokens já está publicado.
 4. **RAG, agentes e produção.** O detalhe de cada caixa. Vários capítulos ainda estão em breve.
+5. **[Certificações](certificacoes/anthropic-e-google.md).** Em paralelo, se a meta é uma credencial da Anthropic ou do Google: quais existem e por onde estudar.
 
 As seções de detalhe assumem o capítulo de tokens. A arquitetura de referência e o estudo de caso podem ser lidos antes: eles recapitulam o mínimo e apontam para o capítulo de tokens quando o mecanismo importa.
 
@@ -29,6 +30,7 @@ Números de preço e o tamanho da janela de cada modelo ficam de fora de propós
 | --- | --- |
 | [Arquitetura](arquitetura/referencia.md) | [Arquitetura de referência](arquitetura/referencia.md) publicada. |
 | [Estudos de caso](estudos-de-caso/loja-entregas.md) | [Loja online e entregas](estudos-de-caso/loja-entregas.md) publicado. |
+| [Certificações](certificacoes/anthropic-e-google.md) | [Anthropic e Google](certificacoes/anthropic-e-google.md) publicado. |
 | [Fundamentos de LLM](fundamentos/index.md) | [Tokens, janela de contexto e statelessness](fundamentos/tokens-janela-contexto.md) publicado. Embeddings e parâmetros de geração em breve. |
 | [RAG](rag/index.md) | Capítulos em breve. |
 | [Agentes e tool calling](agentes/index.md) | Capítulos em breve. |
