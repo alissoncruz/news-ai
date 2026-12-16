@@ -12,6 +12,10 @@ copyright: Alisson. Estudo diário, atualizado capítulo a capítulo.
 docs_dir: docs
 strict: true
 
+# Modelo de edição futura: fica no repositório e não entra no site.
+exclude_docs: |
+  novidades/_modelo.md
+
 theme:
   name: material
   language: pt-BR
@@ -58,6 +62,18 @@ plugins:
       # Warnings do plugin (clone raso, arquivo sem histórico) não derrubam o deploy.
       # A data continua aparecendo; com histórico git ela é a do último commit da página.
       strict: false
+  - material/blog:
+      blog_dir: novidades
+      post_url_format: "{date}/{slug}"
+      archive_name: Arquivo
+      categories_name: Temas
+  - rss:
+      match_path: "novidades/posts/.*"
+      date_from_meta:
+        as_creation: date
+      categories:
+        - categories
+      use_material_blog: true
 
 markdown_extensions:
   - abbr
@@ -92,6 +108,8 @@ validation:
 
 nav:
   - Início: index.md
+  - Novidades da IA:
+      - novidades/index.md
   - Arquitetura:
       - Arquitetura de referência: arquitetura/referencia.md
   - Estudos de caso:
