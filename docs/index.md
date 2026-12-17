@@ -33,10 +33,11 @@ Números de preço e o tamanho da janela de cada modelo ficam de fora de propós
 | [Arquitetura](arquitetura/referencia.md) | [Arquitetura de referência](arquitetura/referencia.md) publicada. |
 | [Estudos de caso](estudos-de-caso/loja-entregas.md) | [Loja online e entregas](estudos-de-caso/loja-entregas.md) publicado. |
 | [Certificações](certificacoes/anthropic-e-google.md) | [Anthropic e Google](certificacoes/anthropic-e-google.md) publicado. |
+| [Glossário](glossario.md) | Termos da trilha, com link para o capítulo de cada um. |
 | [Fundamentos de LLM](fundamentos/index.md) | [Tokens, janela de contexto e statelessness](fundamentos/tokens-janela-contexto.md) publicado. Embeddings e parâmetros de geração em breve. |
 | [RAG](rag/index.md) | Capítulos em breve. |
 | [Agentes e tool calling](agentes/index.md) | Capítulos em breve. |
-| [IA em produção](producao/index.md) | Capítulos em breve. |
+| [IA em produção](producao/index.md) | [Segurança](producao/seguranca.md) publicada. Avaliação, observabilidade e custo ainda em breve. |
 
 ## O que este ebook não substitui
 

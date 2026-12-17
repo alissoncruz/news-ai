@@ -16,6 +16,10 @@ strict: true
 not_in_nav: |
   autor.md
 
+# Modelo de edição futura: fica no repositório e não entra no site.
+exclude_docs: |
+  novidades/_modelo.md
+
 theme:
   name: material
   custom_dir: overrides
@@ -120,6 +124,7 @@ nav:
       - Loja online e entregas: estudos-de-caso/loja-entregas.md
   - Certificações:
       - Anthropic e Google: certificacoes/anthropic-e-google.md
+  - Glossário: glossario.md
   - Fundamentos de LLM:
       - fundamentos/index.md
       - Tokens, janela de contexto e statelessness: fundamentos/tokens-janela-contexto.md
@@ -139,3 +144,4 @@ nav:
       - Avaliação: producao/avaliacao.md
       - Observabilidade: producao/observabilidade.md
       - Custo e latência: producao/custo-e-latencia.md
+      - Segurança: producao/seguranca.md

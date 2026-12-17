@@ -9,3 +9,4 @@ Esta seção assume [Tokens, janela de contexto e statelessness](../fundamentos/
 | [Avaliação](avaliacao.md) | Em breve. |
 | [Observabilidade](observabilidade.md) | Em breve. |
 | [Custo e latência](custo-e-latencia.md) | Em breve. |
+| [Segurança](seguranca.md) | Publicado. |
