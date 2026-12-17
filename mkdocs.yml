@@ -12,12 +12,13 @@ copyright: Alisson. Estudo diário, atualizado capítulo a capítulo.
 docs_dir: docs
 strict: true
 
-# Modelo de edição futura: fica no repositório e não entra no site.
-exclude_docs: |
-  novidades/_modelo.md
+# Página do autor fica fora do menu. O atalho é o botão EU no cabeçalho.
+not_in_nav: |
+  autor.md
 
 theme:
   name: material
+  custom_dir: overrides
   language: pt-BR
   font: false
   palette:
@@ -50,6 +51,9 @@ theme:
     - search.highlight
     - content.code.copy
     - content.action.edit
+
+extra_css:
+  - stylesheets/extra.css
 
 plugins:
   - search:
