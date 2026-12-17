@@ -15,6 +15,7 @@ Os dois capítulos do topo mostram o sistema inteiro. O resto da trilha abre cad
 3. **[Fundamentos de LLM](fundamentos/index.md).** O mecanismo de uma chamada. O capítulo de tokens já está publicado.
 4. **RAG, agentes e produção.** O detalhe de cada caixa. Vários capítulos ainda estão em breve.
 5. **[Certificações](certificacoes/anthropic-e-google.md).** Em paralelo, se a meta é uma credencial da Anthropic ou do Google: quais existem e por onde estudar.
+6. **[Novidades da IA](novidades/index.md).** Edição semanal, com o que saiu de novo e por que isso muda um sistema. Dá para acompanhar pelo RSS.
 
 As seções de detalhe assumem o capítulo de tokens. A arquitetura de referência e o estudo de caso podem ser lidos antes: eles recapitulam o mínimo e apontam para o capítulo de tokens quando o mecanismo importa.
 
@@ -28,6 +29,7 @@ Números de preço e o tamanho da janela de cada modelo ficam de fora de propós
 
 | Seção | Agora |
 | --- | --- |
+| [Novidades da IA](novidades/index.md) | [Edição 1](novidades/index.md), de 15 de dezembro de 2026. Sai toda semana. |
 | [Arquitetura](arquitetura/referencia.md) | [Arquitetura de referência](arquitetura/referencia.md) publicada. |
 | [Estudos de caso](estudos-de-caso/loja-entregas.md) | [Loja online e entregas](estudos-de-caso/loja-entregas.md) publicado. |
 | [Certificações](certificacoes/anthropic-e-google.md) | [Anthropic e Google](certificacoes/anthropic-e-google.md) publicado. |
