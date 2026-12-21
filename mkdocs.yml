@@ -128,6 +128,7 @@ nav:
   - Fundamentos de LLM:
       - fundamentos/index.md
       - Tokens, janela de contexto e statelessness: fundamentos/tokens-janela-contexto.md
+      - Next Token Prediction: fundamentos/next-token-prediction-discernimento.md
       - Embeddings: fundamentos/embeddings.md
       - Parâmetros de geração: fundamentos/parametros-geracao.md
   - RAG:
