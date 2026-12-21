@@ -2,7 +2,7 @@
 
 Engenheiro de software sênior, com foco em IA aplicada e backend. Este ebook é o material de estudo que eu mantenho para mim e para amigos desenvolvedores, enquanto aprofundo arquitetura de sistemas de IA.
 
-Moro em São Paulo. O perfil público está no [LinkedIn](https://www.linkedin.com/in/alisson-cruz-souza/).
+Moro no Piaui. O perfil público está no [LinkedIn](https://www.linkedin.com/in/alisson-cruz-souza/).
 
 ## O que eu faço agora
 
