@@ -124,6 +124,7 @@ nav:
       - Loja online e entregas: estudos-de-caso/loja-entregas.md
   - Certificações:
       - Anthropic e Google: certificacoes/anthropic-e-google.md
+      - Amazon Bedrock: certificacoes/amazon-bedrock.md        
   - Glossário: glossario.md
   - Fundamentos de LLM:
       - fundamentos/index.md
